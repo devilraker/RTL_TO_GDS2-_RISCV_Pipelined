@@ -313,8 +313,6 @@ ex_stage EX_stage_inst(
     .instr_out(instr_EX),
     .branch_target(branch_target),
     .link_addr(link_addr),
-    .slt_flag(slt_flag),
-    .sltu_flag(sltu_flag),
     .branch_taken(branch_taken)
 );
 
